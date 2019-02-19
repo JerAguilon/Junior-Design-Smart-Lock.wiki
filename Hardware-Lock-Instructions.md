@@ -11,6 +11,11 @@ Before the lock can make requests to the server, we first need to register the l
 Python code snippet
 
 ```
+# Run this on whatever device you want, like your laptop
+# All this snippet does is create a lock on the DB. You will
+# then transfer the secret and lock id to the lock device in some
+# file.
+
 import pyrebase
 import requests
 
