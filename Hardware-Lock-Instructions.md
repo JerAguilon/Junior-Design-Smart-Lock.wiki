@@ -81,14 +81,6 @@ print(response.get_json())
 ### Getting a lock status
 ```
 # from the hardware device
-import requests
-
-LOCK_ID = "-LJodsifo_jfaowijfexample"
-SECRET = "password1234"
-
-# Base 64 encode the lock id and secret
-user_pass = base64.b64encode(
-    "{}:{}".format(LOCK_ID, SECRET).encode()).decode('ascii')
 response = client.get(
     '/api/v1/hardware/status',
     headers={
