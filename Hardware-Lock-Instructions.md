@@ -56,6 +56,9 @@ Notice that we set the secret to password1234 and it returned the ID of the lock
 # from the hardware device
 import requests
 
+
+# Optimally, this SHOULD NOT be stored in source code. Keep it in a
+# .ini file and read from it, or use command line arguments.
 LOCK_ID = "-LJodsifo_jfaowijfexample"
 SECRET = "password1234"
 
